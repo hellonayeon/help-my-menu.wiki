@@ -1,9 +1,14 @@
 # 내일배움캠프 프로젝트 (1차) - 헤얿 마이 메뉴
 
+<br>
+
 ## 🔗 라이브
+<a href="http://nayeonkwon.shop">http://nayeonkwon.shop</a>
 
 ## 📢 소개
 여러분의 냉장고에 있는 재료들로 만들 수 있는 요리를 추천 받고, 훌륭한 레시피를 친구들과 공유해보세요.
+
+![실행화면](https://user-images.githubusercontent.com/43202607/135443176-6dfae082-289a-4b4c-9ba8-b75cd0147e4c.gif)
 
 <br>
 
@@ -110,3 +115,4 @@ What's in my 냉장고? 자신이 가지고 있는 재료를 입력할 수 있�
 <br>
 
 ## 👾 문제해결 &nbsp; [Wiki](https://github.com/hellonayeon/recipe-recommend-service/wiki/%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
+ 
